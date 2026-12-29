@@ -9,11 +9,11 @@ Dê dois cliques em `index.html` ou publique a pasta inteira em qualquer hospeda
 ## O que personalizar
 | O quê | Onde |
 |---|---|
-| Número do WhatsApp, mensagem padrão e endereço do mapa | `js/main.js` → objeto `CONFIG` |
+| Número do WhatsApp, mensagem padrão e endereço do mapa | `main.js` → objeto `CONFIG` |
 | Nome da clínica, textos, endereço, horários, CRM, CNPJ | `index.html` |
 | Mensagem específica de cada botão | atributo `data-wa-msg` no botão |
-| Cores e fontes | `css/style.css` → bloco `:root` |
-| Fotos | `assets/img/` (mesmos nomes; ideal ≤ 150 KB cada) |
+| Cores e fontes | `style.css` → bloco `:root` |
+| Fotos | na raiz do projeto (mesmos nomes; ideal ≤ 150 KB cada) |
 | Depoimentos | `index.html`, seção `#depoimentos` (use avaliações reais do Google) |
 
 ## Rastreamento de conversão
